@@ -1,7 +1,7 @@
 import telebot
 from telebot import types
 
-bot = telebot.TeleBot("9274368144:AAHXN5qt1F1f9Q-QNUEq7i6A8qeyZB4h4u8")
+bot = telebot.TeleBot("BOT_TOKEN")
 
 my_text = "Адрес: UQCrVGDaLjoupCU4Fl9HKLOX6li8nYddtjjaZ_470afn0tZK\nКошелёк: Тонкипер"
 
